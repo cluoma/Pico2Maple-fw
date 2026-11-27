@@ -16,8 +16,8 @@ Rumble emulation is available for PS4, PS5, Xbox controllers, and the new Steam 
 
 Download the latest firmware:
 
-* [pico2maple_2026-11-15](firmware/pico2maple_2026-11-15.uf2), USB only for Pico1/2 and Pico1/2-W boards (universal RP2040/RP2350 UF2).
-* [pico2maple-w_2026-11-15](firmware/pico2maple-w_2026-11-15.uf2), USB and wireless for Pico1/2-W boards (universal RP2040/RP2350 UF2).
+* [pico2maple_2026-11-26](firmware/pico2maple_2026-11-26.uf2), USB only for Pico1/2 and Pico1/2-W boards (universal RP2040/RP2350 UF2).
+* [pico2maple-w_2026-11-26](firmware/pico2maple-w_2026-11-26.uf2), USB and wireless for Pico1/2-W boards (universal RP2040/RP2350 UF2).
 
 To install the firmware on the Pico:
 
@@ -61,6 +61,7 @@ The following wireless Dreamcast controller projects have basic support (control
 
 * [Dreamwave Controller](https://github.com/cluoma/dreamwave)
 * [Pulsar Dreamcast BLE](https://github.com/alwaysEpic/pulsar-dreamcast-ble)
+* [BitLink DC](https://8bitmods.gitbook.io/manuals/bitlink-dc-adapter)
 
 ### BT Pairing
 

@@ -1,5 +1,9 @@
 # Pico2Maple Changelog
 
+## 2026-11-26
+
+* Add support for BitLinkDC in BLE mode
+
 ## 2026-11-15
 
 * Added a VMU Menu (OLED required). Switch to any existing VMU on the device or create new VMUs for existing GameIDs.
